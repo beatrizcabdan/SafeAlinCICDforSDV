@@ -1,0 +1,186 @@
+body {
+  margin: 0;
+  background: white;
+  color: #1f2933;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.65;
+}
+
+.page {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.site-header {
+  margin-bottom: 3rem;
+  border-bottom: 1px solid white;
+  padding-bottom: 1.5rem;
+}
+
+h1 {
+  font-size: 2.4rem;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+  margin: 0 0 1rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #4b5563;
+  max-width: 680px;
+}
+
+.figure-section {
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.figure {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 0 auto;
+  background: white;
+}
+
+.poly {
+  stroke: black;
+  stroke-width: 1;
+  cursor: pointer;
+  pointer-events: all;
+  transition: fill 0.2s ease, opacity 0.2s ease;
+}
+
+.poly:hover {
+  opacity: 0.9;
+  filter: brightness(1.1);
+}
+
+.high-usef {
+  fill: darkgreen;
+}
+
+.medium-usef {
+  fill: green;
+}
+
+.low-usef {
+  fill: lightgreen;
+}
+
+.caption {
+  font-size: 0.95rem;
+  color: grey;
+  margin-top: 0.75rem;
+  text-align: center;
+}
+
+.references {
+  margin-top: 3rem;
+  border-top: 1px solid grey;
+  padding-top: 2rem;
+}
+
+.references p {
+  margin-bottom: 1.25rem;
+}
+
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: min(500px, 90vw);
+
+  background: white;
+  border-radius: 16px;
+
+  border: 1px solid white;
+
+  padding: 1.75rem 2rem;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.08),
+    0 4px 10px rgba(0, 0, 0, 0.04);
+
+  z-index: 1000;
+}
+
+.popup h2 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: black;
+}
+
+.popup p {
+  margin: 0;
+  line-height: 1.7;
+  color: grey;
+}
+
+.hidden {
+  display: none;
+}
+
+#close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #f3f4f6;
+  color: #6b7280;
+
+  cursor: pointer;
+
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+#close:hover {
+  background: #e5e7eb;
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(2px);
+
+  z-index: 999;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.legend-symbol {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+
+.legend-symbol rect {
+  stroke: rgba(0, 0, 0, 0.2);
+  stroke-width: 1;
+}

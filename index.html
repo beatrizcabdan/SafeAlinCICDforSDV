@@ -1,0 +1,102 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Interactive polygons</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <h1>Interactive Polygon Figure</h1>
+      <p class="subtitle">
+        A concise scholarly description of the figure, its purpose, and how the
+        reader should interpret the highlighted polygonal regions.
+      </p>
+    </header>
+
+    <section class="figure-section">
+      <svg viewBox="0 0 500 300" class="figure" aria-label="Interactive polygon figure">
+        <polygon
+            points="50,50 200,40 170,160 70,180"
+            class="poly high-usef"
+            data-title="Polygon A"
+            data-info="Information about Polygon A."
+        />
+
+        <polygon
+            points="230,60 420,80 390,200 250,170"
+            class="poly medium-usef"
+            data-title="Polygon B"
+            data-info="Information about Polygon B."
+        />
+
+        <polygon
+            points="120,200 260,190 330,270 80,260"
+            class="poly low-usef"
+            data-title="Polygon C"
+            data-info="Information about Polygon C."
+        />
+      </svg>
+
+        <div class="legend">
+        <div class="legend-item">
+        <svg class="legend-symbol" viewBox="0 0 16 16">
+        <rect class="high-usef" x="1" y="1" width="14" height="14" rx="2" />
+        </svg>
+        <span>High</span>
+        </div>
+
+        <div class="legend-item">
+        <svg class="legend-symbol" viewBox="0 0 16 16">
+        <rect class="medium-usef" x="1" y="1" width="14" height="14" rx="2" />
+        </svg>
+        <span>Medium</span>
+        </div>
+
+        <div class="legend-item">
+        <svg class="legend-symbol" viewBox="0 0 16 16">
+        <rect class="low-usef" x="1" y="1" width="14" height="14" rx="2" />
+        </svg>
+        <span>Low</span>
+        </div>
+        </div>
+
+
+      <p class="caption">
+        Figure 1. Interactive polygonal representation. Hover over a region for
+        emphasis; click a region to inspect additional information.
+      </p>
+    </section>
+
+    <section class="references">
+      <p>
+        This paragraph can introduce the analytical context of the figure,
+        describing what the polygonal regions represent and how they relate to
+        the broader argument.
+      </p>
+
+      <p>
+        A second paragraph may discuss methodological assumptions, relevant
+        datasets, or interpretive limitations associated with the visualization.
+      </p>
+
+      <p>
+        References: Author, A. (2024). <em>Title of relevant work</em>.
+        Journal or Publisher. Author, B. (2022). “Article title.”
+        <em>Journal Name</em>, 12(3), 45–67.
+      </p>
+    </section>
+  </main>
+
+    <div id="overlay" class="overlay hidden"></div>
+
+    <div id="popup" class="popup hidden">
+      <button id="close">×</button>
+      <h2 id="popup-title"></h2>
+      <p id="popup-text"></p>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
